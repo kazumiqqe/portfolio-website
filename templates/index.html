@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <!-- meta теги - информация о странице для браузера -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое Портфолио</title>
+
+    <!-- Подключаем CSS файл из папки static -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- Основной контент -->
+    <main>
+        <!-- Hero секция - главный акцент -->
+        <section class="hero">
+            <h1 class="hero-title">Автоматизирую ваш бизнес с помощью Telegram-ботов</h1>
+            <p class="hero-subtitle">Создаю умных ботов, которые экономят ваше время, увеличивают продажи и улучшают взаимодействие с клиентами</p>
+            <div class="hero-benefits">
+                <div class="benefit">
+                    <span class="benefit-icon">⚡</span>
+                    <h3>Быстрая разработка</h3>
+                    <p>От идеи до готового решения за 1-2 недели</p>
+                </div>
+                <div class="benefit">
+                    <span class="benefit-icon">💰</span>
+                    <h3>Реальные результаты</h3>
+                    <p>Боты с живой аудиторией и доказанной эффективностью</p>
+                </div>
+                <div class="benefit">
+                    <span class="benefit-icon">🎯</span>
+                    <h3>Под ваши задачи</h3>
+                    <p>Индивидуальное решение для вашего бизнеса</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Что я могу для вас сделать" -->
+        <section class="services">
+            <h2>Что я могу для вас сделать</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">🤖</span>
+                    <h3>Telegram-боты для бизнеса</h3>
+                    <p>Системы бронирования, приема заказов, консультации клиентов - автоматизирую рутину вашего бизнеса</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">📊</span>
+                    <h3>Боты с AI и аналитикой</h3>
+                    <p>Интеграция с ChatGPT, умные советники, анализ данных и персонализированные рекомендации</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🔔</span>
+                    <h3>Системы уведомлений</h3>
+                    <p>Напоминания, рассылки, трекинг привычек - держите связь с вашей аудиторией</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">💪</span>
+                    <h3>Специализированные решения</h3>
+                    <p>Фитнес-трекеры, образовательные боты, CRM-системы - реализую вашу идею</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Портфолио" -->
+        <section class="portfolio">
+            <h2>Реализованные проекты</h2>
+            <p class="projects-note">Примеры решений, которые уже работают и приносят результат</p>
+            <div class="projects">
+                
+                <!-- Проект 1: Gym Bot -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <h3>Фитнес-бот с AI тренером</h3>
+                    </div>
+                    <div class="project-details">
+                        <p class="project-description"><strong>Результат:</strong> Бот с реальной аудиторией пользователей. Автоматизирует составление программ тренировок, отслеживает прогресс и дает персонализированные советы через AI.</p>
+                        <p class="project-value">💡 Экономит время тренера и повышает вовлеченность клиентов</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">aiogram</span>
+                            <span class="tech-tag">SQLite</span>
+                            <span class="tech-tag">AI API</span>
+                        </div>
+                        <a href="https://github.com/kazumiqqe/bot_gym" target="_blank" class="github-btn">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Проект 2: Service Booking Bot -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <h3>Система онлайн-записи</h3>
+                    </div>
+                    <div class="project-details">
+                        <p class="project-description"><strong>Результат:</strong> Полноценная CRM для приема заказов. Клиенты записываются через бот, админ управляет расписанием, автоматические напоминания.</p>
+                        <p class="project-value">💡 Заменяет менеджера по записи и снижает количество пропущенных встреч</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">telebot</span>
+                            <span class="tech-tag">SQLite</span>
+                        </div>
+                        <a href="https://github.com/kazumiqqe/service-booking-bot" target="_blank" class="github-btn">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Проект 3: Habit Tracker -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <h3>Трекер привычек</h3>
+                    </div>
+                    <div class="project-details">
+                        <p class="project-description"><strong>Результат:</strong> Помогает пользователям формировать полезные привычки. Система streak-серий, ежедневные напоминания, визуализация прогресса.</p>
+                        <p class="project-value">💡 Повышает мотивацию и удержание пользователей в продукте</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">aiogram</span>
+                            <span class="tech-tag">SQLite</span>
+                            <span class="tech-tag">APScheduler</span>
+                        </div>
+                        <a href="https://github.com/kazumiqqe/habit-tracker-bot" target="_blank" class="github-btn">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Проект 4: Reminder Bot -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <h3>Умный планировщик задач</h3>
+                    </div>
+                    <div class="project-details">
+                        <p class="project-description"><strong>Результат:</strong> Интеллектуальная система напоминаний с гибкой настройкой времени. Понимает естественный язык ("через 5 минут", "завтра в 10:00").</p>
+                        <p class="project-value">💡 Помогает не забывать важные дела и повышает продуктивность</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">aiogram</span>
+                            <span class="tech-tag">APScheduler</span>
+                        </div>
+                        <a href="https://github.com/kazumiqqe/telegram-reminder-bot" target="_blank" class="github-btn">GitHub →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Секция "Обо мне" - теперь в конце -->
+        <section class="about">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <div class="photo">
+                    <img src="{{ url_for('static', filename='images/photo.jpg') }}" alt="Тамерлан">
+                </div>
+                <div class="info">
+                    <p class="greeting">Тамерлан</p>
+                    <p class="description">Студент первого курса, специализируюсь на разработке Telegram-ботов на Python. Изучаю веб-разработку и активно работаю над реальными проектами для фриланса. Мои боты уже используются реальными пользователями и решают конкретные бизнес-задачи.</p>
+                    <p class="description">Готов обсудить ваш проект и предложить оптимальное решение.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 Мое Портфолио</p>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
