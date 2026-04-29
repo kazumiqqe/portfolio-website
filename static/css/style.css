@@ -500,15 +500,6 @@ body::before {
     box-shadow: 0 20px 60px rgba(99, 102, 241, 0.2);
 }
 
-.service-number {
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: var(--primary);
-    margin-bottom: 1rem;
-    position: relative;
-    z-index: 1;
-}
-
 .service-icon {
     font-size: 3rem;
     margin-bottom: 1.5rem;
